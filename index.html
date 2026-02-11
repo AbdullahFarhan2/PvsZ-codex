@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Garden Guard: PvZ Inspired</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="hud">
+      <div class="hud-card">☀️ <span id="sun-count">150</span></div>
+      <div class="hud-card">Wave <span id="wave-count">1</span></div>
+      <div class="hud-card">Selected: <span id="selected-plant">None</span></div>
+      <button id="pause-btn" class="ui-btn">Pause</button>
+      <button id="restart-btn" class="ui-btn">Restart</button>
+    </header>
+
+    <section id="seed-bank" aria-label="Plants"></section>
+
+    <div class="board-wrap">
+      <canvas id="game-canvas" width="1134" height="630"></canvas>
+      <div id="overlay" class="overlay hidden"></div>
+    </div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
